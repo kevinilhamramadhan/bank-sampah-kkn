@@ -1,0 +1,6 @@
+# Caddy otomatis mengurus sertifikat HTTPS (Let's Encrypt) untuk $DOMAIN.
+# Pastikan DNS A record domain sudah mengarah ke IP VPS sebelum start.
+{$DOMAIN} {
+	encode gzip
+	reverse_proxy backend:8000
+}
